@@ -1,0 +1,409 @@
+Statistical Significance Summary
+========================================
+Paired t-tests, Wilcoxon signed-rank tests, 95% confidence intervals, and Cohen's d computed between every pair of methods with matching multi-seed data, for each dataset x model x worker-count x IID/non-IID combination present in logs/.
+
+[cifar10 / resnet18 / 2 workers / IID]
+  adalocalsgd (85.15% ± 0.35) vs fedavg (85.21% ± 0.20): diff=-0.057 pts, 95% CI [-0.503, 0.389], t-test p=0.6394 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.316
+  adalocalsgd (85.15% ± 0.35) vs local_100 (85.43% ± 0.36): diff=-0.280 pts, 95% CI [-0.305, -0.255], t-test p=0.0004 (significant), Wilcoxon p=0.2500, Cohen's d=-28.000
+  fedavg (85.21% ± 0.20) vs local_100 (85.43% ± 0.36): diff=-0.223 pts, 95% CI [-0.693, 0.246], t-test p=0.1773 (not significant), Wilcoxon p=0.2500, Cohen's d=-1.181
+
+[cifar10 / resnet18 / 2 workers / Non-IID]
+  adalocalsgd (80.30% ± 4.98) vs fedavg (76.15% ± 4.36): diff=4.153 pts, 95% CI [1.127, 7.180], t-test p=0.0275 (significant), Wilcoxon p=0.2500, Cohen's d=3.409
+  adalocalsgd (80.30% ± 4.98) vs local_100 (81.90% ± 2.16): diff=-1.597 pts, 95% CI [-8.620, 5.426], t-test p=0.4311 (not significant), Wilcoxon p=0.7500, Cohen's d=-0.565
+  fedavg (76.15% ± 4.36) vs local_100 (81.90% ± 2.16): diff=-5.750 pts, 95% CI [-11.573, 0.073], t-test p=0.0512 (not significant), Wilcoxon p=0.2500, Cohen's d=-2.453
+
+[cifar10 / resnet18 / 4 workers / IID]
+  adacomm (84.52% ± 0.49) vs adalocalsgd (84.37% ± 0.33): diff=0.148 pts, 95% CI [-0.584, 0.880], t-test p=0.6044 (not significant), Wilcoxon p=0.6250, Cohen's d=0.251
+  adacomm (84.52% ± 0.49) vs fedavg (84.14% ± 0.42): diff=0.378 pts, 95% CI [-0.496, 1.252], t-test p=0.2963 (not significant), Wilcoxon p=0.3125, Cohen's d=0.537
+  adacomm (84.52% ± 0.49) vs fednova (84.14% ± 0.40): diff=0.386 pts, 95% CI [-0.589, 1.361], t-test p=0.3335 (not significant), Wilcoxon p=0.4375, Cohen's d=0.491
+  adacomm (84.52% ± 0.49) vs fedprox (83.98% ± 0.23): diff=0.544 pts, 95% CI [-0.131, 1.219], t-test p=0.0889 (not significant), Wilcoxon p=0.0625, Cohen's d=1.001
+  adacomm (84.52% ± 0.49) vs local_10 (84.36% ± 0.20): diff=0.158 pts, 95% CI [-0.316, 0.632], t-test p=0.4073 (not significant), Wilcoxon p=0.8125, Cohen's d=0.414
+  adacomm (84.52% ± 0.49) vs local_100 (84.21% ± 0.27): diff=0.316 pts, 95% CI [-0.620, 1.252], t-test p=0.4018 (not significant), Wilcoxon p=0.4375, Cohen's d=0.419
+  adacomm (84.52% ± 0.49) vs local_20 (83.86% ± 0.26): diff=0.664 pts, 95% CI [-0.055, 1.383], t-test p=0.0624 (not significant), Wilcoxon p=0.1250, Cohen's d=1.147
+  adacomm (84.52% ± 0.49) vs local_5 (84.59% ± 0.34): diff=-0.072 pts, 95% CI [-0.721, 0.577], t-test p=0.7735 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.138
+  adacomm (84.52% ± 0.49) vs local_50 (83.96% ± 0.35): diff=0.560 pts, 95% CI [-0.311, 1.431], t-test p=0.1489 (not significant), Wilcoxon p=0.1250, Cohen's d=0.798
+  adalocalsgd (84.37% ± 0.33) vs fedavg (84.14% ± 0.42): diff=0.230 pts, 95% CI [-0.557, 1.017], t-test p=0.4629 (not significant), Wilcoxon p=0.6250, Cohen's d=0.363
+  adalocalsgd (84.37% ± 0.33) vs fednova (84.14% ± 0.40): diff=0.238 pts, 95% CI [-0.531, 1.007], t-test p=0.4389 (not significant), Wilcoxon p=0.8125, Cohen's d=0.384
+  adalocalsgd (84.37% ± 0.33) vs fedprox (83.98% ± 0.23): diff=0.396 pts, 95% CI [-0.107, 0.899], t-test p=0.0942 (not significant), Wilcoxon p=0.1875, Cohen's d=0.977
+  adalocalsgd (84.37% ± 0.33) vs local_10 (84.36% ± 0.20): diff=0.010 pts, 95% CI [-0.515, 0.535], t-test p=0.9604 (not significant), Wilcoxon p=0.8125, Cohen's d=0.024
+  adalocalsgd (84.37% ± 0.33) vs local_100 (84.21% ± 0.27): diff=0.168 pts, 95% CI [-0.305, 0.641], t-test p=0.3798 (not significant), Wilcoxon p=0.4375, Cohen's d=0.441
+  adalocalsgd (84.37% ± 0.33) vs local_20 (83.86% ± 0.26): diff=0.516 pts, 95% CI [0.211, 0.821], t-test p=0.0094 (significant), Wilcoxon p=0.0625, Cohen's d=2.097
+  adalocalsgd (84.37% ± 0.33) vs local_5 (84.59% ± 0.34): diff=-0.220 pts, 95% CI [-0.625, 0.185], t-test p=0.2058 (not significant), Wilcoxon p=0.2500, Cohen's d=-0.675
+  adalocalsgd (84.37% ± 0.33) vs local_50 (83.96% ± 0.35): diff=0.412 pts, 95% CI [-0.326, 1.150], t-test p=0.1963 (not significant), Wilcoxon p=0.3125, Cohen's d=0.693
+  fedavg (84.14% ± 0.42) vs fednova (84.14% ± 0.40): diff=0.008 pts, 95% CI [-0.483, 0.499], t-test p=0.9661 (not significant), Wilcoxon p=0.8750, Cohen's d=0.020
+  fedavg (84.14% ± 0.42) vs fedprox (83.98% ± 0.23): diff=0.166 pts, 95% CI [-0.530, 0.862], t-test p=0.5439 (not significant), Wilcoxon p=0.4375, Cohen's d=0.296
+  fedavg (84.14% ± 0.42) vs local_10 (84.36% ± 0.20): diff=-0.220 pts, 95% CI [-0.841, 0.401], t-test p=0.3808 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.440
+  fedavg (84.14% ± 0.42) vs local_100 (84.21% ± 0.27): diff=-0.062 pts, 95% CI [-0.689, 0.565], t-test p=0.7973 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.123
+  fedavg (84.14% ± 0.42) vs local_20 (83.86% ± 0.26): diff=0.286 pts, 95% CI [-0.242, 0.814], t-test p=0.2072 (not significant), Wilcoxon p=0.5000, Cohen's d=0.672
+  fedavg (84.14% ± 0.42) vs local_5 (84.59% ± 0.34): diff=-0.450 pts, 95% CI [-0.959, 0.059], t-test p=0.0703 (not significant), Wilcoxon p=0.1250, Cohen's d=-1.097
+  fedavg (84.14% ± 0.42) vs local_50 (83.96% ± 0.35): diff=0.182 pts, 95% CI [-0.590, 0.954], t-test p=0.5485 (not significant), Wilcoxon p=0.6250, Cohen's d=0.293
+  fednova (84.14% ± 0.40) vs fedprox (83.98% ± 0.23): diff=0.158 pts, 95% CI [-0.293, 0.609], t-test p=0.3857 (not significant), Wilcoxon p=0.8125, Cohen's d=0.435
+  fednova (84.14% ± 0.40) vs local_10 (84.36% ± 0.20): diff=-0.228 pts, 95% CI [-0.760, 0.304], t-test p=0.2998 (not significant), Wilcoxon p=0.3750, Cohen's d=-0.532
+  fednova (84.14% ± 0.40) vs local_100 (84.21% ± 0.27): diff=-0.070 pts, 95% CI [-0.500, 0.360], t-test p=0.6749 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.202
+  fednova (84.14% ± 0.40) vs local_20 (83.86% ± 0.26): diff=0.278 pts, 95% CI [-0.260, 0.816], t-test p=0.2247 (not significant), Wilcoxon p=0.3750, Cohen's d=0.642
+  fednova (84.14% ± 0.40) vs local_5 (84.59% ± 0.34): diff=-0.458 pts, 95% CI [-1.190, 0.274], t-test p=0.1574 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.777
+  fednova (84.14% ± 0.40) vs local_50 (83.96% ± 0.35): diff=0.174 pts, 95% CI [-0.288, 0.636], t-test p=0.3552 (not significant), Wilcoxon p=0.3125, Cohen's d=0.467
+  fedprox (83.98% ± 0.23) vs local_10 (84.36% ± 0.20): diff=-0.386 pts, 95% CI [-0.608, -0.164], t-test p=0.0084 (significant), Wilcoxon p=0.0625, Cohen's d=-2.164
+  fedprox (83.98% ± 0.23) vs local_100 (84.21% ± 0.27): diff=-0.228 pts, 95% CI [-0.617, 0.161], t-test p=0.1792 (not significant), Wilcoxon p=0.2500, Cohen's d=-0.727
+  fedprox (83.98% ± 0.23) vs local_20 (83.86% ± 0.26): diff=0.120 pts, 95% CI [-0.308, 0.548], t-test p=0.4797 (not significant), Wilcoxon p=0.8125, Cohen's d=0.348
+  fedprox (83.98% ± 0.23) vs local_5 (84.59% ± 0.34): diff=-0.616 pts, 95% CI [-1.246, 0.014], t-test p=0.0533 (not significant), Wilcoxon p=0.1250, Cohen's d=-1.214
+  fedprox (83.98% ± 0.23) vs local_50 (83.96% ± 0.35): diff=0.016 pts, 95% CI [-0.301, 0.333], t-test p=0.8954 (not significant), Wilcoxon p=0.8125, Cohen's d=0.063
+  local_10 (84.36% ± 0.20) vs local_100 (84.21% ± 0.27): diff=0.158 pts, 95% CI [-0.360, 0.676], t-test p=0.4445 (not significant), Wilcoxon p=0.4375, Cohen's d=0.379
+  local_10 (84.36% ± 0.20) vs local_20 (83.86% ± 0.26): diff=0.506 pts, 95% CI [0.080, 0.932], t-test p=0.0299 (significant), Wilcoxon p=0.1250, Cohen's d=1.476
+  local_10 (84.36% ± 0.20) vs local_5 (84.59% ± 0.34): diff=-0.230 pts, 95% CI [-0.766, 0.306], t-test p=0.2993 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.533
+  local_10 (84.36% ± 0.20) vs local_50 (83.96% ± 0.35): diff=0.402 pts, 95% CI [-0.039, 0.843], t-test p=0.0648 (not significant), Wilcoxon p=0.0625, Cohen's d=1.131
+  local_100 (84.21% ± 0.27) vs local_20 (83.86% ± 0.26): diff=0.348 pts, 95% CI [-0.057, 0.753], t-test p=0.0754 (not significant), Wilcoxon p=0.1250, Cohen's d=1.068
+  local_100 (84.21% ± 0.27) vs local_5 (84.59% ± 0.34): diff=-0.388 pts, 95% CI [-0.993, 0.217], t-test p=0.1497 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.796
+  local_100 (84.21% ± 0.27) vs local_50 (83.96% ± 0.35): diff=0.244 pts, 95% CI [-0.190, 0.678], t-test p=0.1935 (not significant), Wilcoxon p=0.1875, Cohen's d=0.698
+  local_20 (83.86% ± 0.26) vs local_5 (84.59% ± 0.34): diff=-0.736 pts, 95% CI [-1.015, -0.457], t-test p=0.0018 (significant), Wilcoxon p=0.0625, Cohen's d=-3.281
+  local_20 (83.86% ± 0.26) vs local_50 (83.96% ± 0.35): diff=-0.104 pts, 95% CI [-0.776, 0.568], t-test p=0.6898 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.192
+  local_5 (84.59% ± 0.34) vs local_50 (83.96% ± 0.35): diff=0.632 pts, 95% CI [-0.219, 1.483], t-test p=0.1082 (not significant), Wilcoxon p=0.1250, Cohen's d=0.922
+
+[cifar10 / resnet18 / 4 workers / Non-IID]
+  adacomm (80.98% ± 1.35) vs adalocalsgd (80.12% ± 1.44): diff=0.856 pts, 95% CI [-0.275, 1.987], t-test p=0.1036 (not significant), Wilcoxon p=0.0625, Cohen's d=0.939
+  adacomm (80.98% ± 1.35) vs fedavg (78.78% ± 2.12): diff=2.196 pts, 95% CI [0.475, 3.917], t-test p=0.0240 (significant), Wilcoxon p=0.0625, Cohen's d=1.584
+  adacomm (80.98% ± 1.35) vs fednova (78.81% ± 1.81): diff=2.170 pts, 95% CI [1.147, 3.193], t-test p=0.0042 (significant), Wilcoxon p=0.0625, Cohen's d=2.633
+  adacomm (80.98% ± 1.35) vs fedprox (78.56% ± 2.41): diff=2.422 pts, 95% CI [0.571, 4.273], t-test p=0.0221 (significant), Wilcoxon p=0.0625, Cohen's d=1.625
+  adacomm (80.98% ± 1.35) vs local_10 (79.64% ± 1.96): diff=1.336 pts, 95% CI [0.045, 2.627], t-test p=0.0454 (significant), Wilcoxon p=0.1250, Cohen's d=1.285
+  adacomm (80.98% ± 1.35) vs local_100 (80.69% ± 1.10): diff=0.294 pts, 95% CI [-1.071, 1.659], t-test p=0.5821 (not significant), Wilcoxon p=0.3750, Cohen's d=0.267
+  adacomm (80.98% ± 1.35) vs local_20 (80.00% ± 0.83): diff=0.976 pts, 95% CI [0.004, 1.948], t-test p=0.0495 (significant), Wilcoxon p=0.1250, Cohen's d=1.246
+  adacomm (80.98% ± 1.35) vs local_5 (79.95% ± 2.03): diff=1.028 pts, 95% CI [-0.970, 3.026], t-test p=0.2263 (not significant), Wilcoxon p=0.1875, Cohen's d=0.639
+  adacomm (80.98% ± 1.35) vs local_50 (80.18% ± 1.33): diff=0.804 pts, 95% CI [-0.597, 2.205], t-test p=0.1864 (not significant), Wilcoxon p=0.1875, Cohen's d=0.712
+  adalocalsgd (80.12% ± 1.44) vs fedavg (78.78% ± 2.12): diff=1.340 pts, 95% CI [0.070, 2.610], t-test p=0.0429 (significant), Wilcoxon p=0.0625, Cohen's d=1.310
+  adalocalsgd (80.12% ± 1.44) vs fednova (78.81% ± 1.81): diff=1.314 pts, 95% CI [0.306, 2.322], t-test p=0.0224 (significant), Wilcoxon p=0.0625, Cohen's d=1.618
+  adalocalsgd (80.12% ± 1.44) vs fedprox (78.56% ± 2.41): diff=1.566 pts, 95% CI [-0.326, 3.458], t-test p=0.0832 (not significant), Wilcoxon p=0.0625, Cohen's d=1.027
+  adalocalsgd (80.12% ± 1.44) vs local_10 (79.64% ± 1.96): diff=0.480 pts, 95% CI [-0.311, 1.271], t-test p=0.1672 (not significant), Wilcoxon p=0.1875, Cohen's d=0.754
+  adalocalsgd (80.12% ± 1.44) vs local_100 (80.69% ± 1.10): diff=-0.562 pts, 95% CI [-1.455, 0.331], t-test p=0.1555 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.781
+  adalocalsgd (80.12% ± 1.44) vs local_20 (80.00% ± 0.83): diff=0.120 pts, 95% CI [-0.675, 0.915], t-test p=0.6967 (not significant), Wilcoxon p=0.8125, Cohen's d=0.187
+  adalocalsgd (80.12% ± 1.44) vs local_5 (79.95% ± 2.03): diff=0.172 pts, 95% CI [-0.967, 1.311], t-test p=0.6965 (not significant), Wilcoxon p=0.8125, Cohen's d=0.188
+  adalocalsgd (80.12% ± 1.44) vs local_50 (80.18% ± 1.33): diff=-0.052 pts, 95% CI [-1.018, 0.914], t-test p=0.8884 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.067
+  fedavg (78.78% ± 2.12) vs fednova (78.81% ± 1.81): diff=-0.026 pts, 95% CI [-0.764, 0.712], t-test p=0.9268 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.044
+  fedavg (78.78% ± 2.12) vs fedprox (78.56% ± 2.41): diff=0.226 pts, 95% CI [-0.673, 1.125], t-test p=0.5235 (not significant), Wilcoxon p=0.4375, Cohen's d=0.312
+  fedavg (78.78% ± 2.12) vs local_10 (79.64% ± 1.96): diff=-0.860 pts, 95% CI [-1.706, -0.014], t-test p=0.0477 (significant), Wilcoxon p=0.0625, Cohen's d=-1.262
+  fedavg (78.78% ± 2.12) vs local_100 (80.69% ± 1.10): diff=-1.902 pts, 95% CI [-3.835, 0.031], t-test p=0.0523 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.222
+  fedavg (78.78% ± 2.12) vs local_20 (80.00% ± 0.83): diff=-1.220 pts, 95% CI [-3.035, 0.595], t-test p=0.1354 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.835
+  fedavg (78.78% ± 2.12) vs local_5 (79.95% ± 2.03): diff=-1.168 pts, 95% CI [-2.357, 0.021], t-test p=0.0526 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.220
+  fedavg (78.78% ± 2.12) vs local_50 (80.18% ± 1.33): diff=-1.392 pts, 95% CI [-3.412, 0.628], t-test p=0.1283 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.855
+  fednova (78.81% ± 1.81) vs fedprox (78.56% ± 2.41): diff=0.252 pts, 95% CI [-0.705, 1.209], t-test p=0.5050 (not significant), Wilcoxon p=1.0000, Cohen's d=0.327
+  fednova (78.81% ± 1.81) vs local_10 (79.64% ± 1.96): diff=-0.834 pts, 95% CI [-1.519, -0.149], t-test p=0.0277 (significant), Wilcoxon p=0.0625, Cohen's d=-1.512
+  fednova (78.81% ± 1.81) vs local_100 (80.69% ± 1.10): diff=-1.876 pts, 95% CI [-3.534, -0.218], t-test p=0.0348 (significant), Wilcoxon p=0.0625, Cohen's d=-1.405
+  fednova (78.81% ± 1.81) vs local_20 (80.00% ± 0.83): diff=-1.194 pts, 95% CI [-2.598, 0.210], t-test p=0.0775 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.056
+  fednova (78.81% ± 1.81) vs local_5 (79.95% ± 2.03): diff=-1.142 pts, 95% CI [-2.614, 0.330], t-test p=0.0975 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.964
+  fednova (78.81% ± 1.81) vs local_50 (80.18% ± 1.33): diff=-1.366 pts, 95% CI [-3.088, 0.356], t-test p=0.0924 (not significant), Wilcoxon p=0.0625, Cohen's d=-0.985
+  fedprox (78.56% ± 2.41) vs local_10 (79.64% ± 1.96): diff=-1.086 pts, 95% CI [-2.521, 0.349], t-test p=0.1036 (not significant), Wilcoxon p=0.0625, Cohen's d=-0.939
+  fedprox (78.56% ± 2.41) vs local_100 (80.69% ± 1.10): diff=-2.128 pts, 95% CI [-4.693, 0.437], t-test p=0.0827 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.030
+  fedprox (78.56% ± 2.41) vs local_20 (80.00% ± 0.83): diff=-1.446 pts, 95% CI [-3.738, 0.846], t-test p=0.1547 (not significant), Wilcoxon p=0.0625, Cohen's d=-0.784
+  fedprox (78.56% ± 2.41) vs local_5 (79.95% ± 2.03): diff=-1.394 pts, 95% CI [-3.450, 0.662], t-test p=0.1328 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.842
+  fedprox (78.56% ± 2.41) vs local_50 (80.18% ± 1.33): diff=-1.618 pts, 95% CI [-4.270, 1.034], t-test p=0.1655 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.758
+  local_10 (79.64% ± 1.96) vs local_100 (80.69% ± 1.10): diff=-1.042 pts, 95% CI [-2.495, 0.411], t-test p=0.1172 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.891
+  local_10 (79.64% ± 1.96) vs local_20 (80.00% ± 0.83): diff=-0.360 pts, 95% CI [-1.799, 1.079], t-test p=0.5256 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.311
+  local_10 (79.64% ± 1.96) vs local_5 (79.95% ± 2.03): diff=-0.308 pts, 95% CI [-1.317, 0.701], t-test p=0.4444 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.379
+  local_10 (79.64% ± 1.96) vs local_50 (80.18% ± 1.33): diff=-0.532 pts, 95% CI [-1.945, 0.881], t-test p=0.3549 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.467
+  local_100 (80.69% ± 1.10) vs local_20 (80.00% ± 0.83): diff=0.682 pts, 95% CI [0.064, 1.300], t-test p=0.0375 (significant), Wilcoxon p=0.0625, Cohen's d=1.371
+  local_100 (80.69% ± 1.10) vs local_5 (79.95% ± 2.03): diff=0.734 pts, 95% CI [-0.642, 2.110], t-test p=0.2128 (not significant), Wilcoxon p=0.3125, Cohen's d=0.662
+  local_100 (80.69% ± 1.10) vs local_50 (80.18% ± 1.33): diff=0.510 pts, 95% CI [0.157, 0.863], t-test p=0.0160 (significant), Wilcoxon p=0.0625, Cohen's d=1.792
+  local_20 (80.00% ± 0.83) vs local_5 (79.95% ± 2.03): diff=0.052 pts, 95% CI [-1.608, 1.712], t-test p=0.9349 (not significant), Wilcoxon p=1.0000, Cohen's d=0.039
+  local_20 (80.00% ± 0.83) vs local_50 (80.18% ± 1.33): diff=-0.172 pts, 95% CI [-1.029, 0.685], t-test p=0.6071 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.249
+  local_5 (79.95% ± 2.03) vs local_50 (80.18% ± 1.33): diff=-0.224 pts, 95% CI [-1.614, 1.166], t-test p=0.6776 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.200
+
+[cifar10 / resnet18 / 8 workers / IID]
+  adalocalsgd (82.94% ± 0.28) vs fedavg (83.04% ± 0.28): diff=-0.103 pts, 95% CI [-0.719, 0.512], t-test p=0.5452 (not significant), Wilcoxon p=0.7500, Cohen's d=-0.417
+  adalocalsgd (82.94% ± 0.28) vs local_100 (82.14% ± 0.46): diff=0.793 pts, 95% CI [-0.803, 2.390], t-test p=0.1659 (not significant), Wilcoxon p=0.2500, Cohen's d=1.235
+  fedavg (83.04% ± 0.28) vs local_100 (82.14% ± 0.46): diff=0.897 pts, 95% CI [-0.188, 1.981], t-test p=0.0707 (not significant), Wilcoxon p=0.2500, Cohen's d=2.054
+
+[cifar10 / resnet18 / 8 workers / Non-IID]
+  adalocalsgd (79.44% ± 1.04) vs fedavg (79.31% ± 1.36): diff=0.137 pts, 95% CI [-0.747, 1.020], t-test p=0.5742 (not significant), Wilcoxon p=0.5000, Cohen's d=0.384
+  adalocalsgd (79.44% ± 1.04) vs local_100 (78.82% ± 0.92): diff=0.623 pts, 95% CI [-1.349, 2.595], t-test p=0.3069 (not significant), Wilcoxon p=0.5000, Cohen's d=0.785
+  fedavg (79.31% ± 1.36) vs local_100 (78.82% ± 0.92): diff=0.487 pts, 95% CI [-2.283, 3.257], t-test p=0.5286 (not significant), Wilcoxon p=0.7500, Cohen's d=0.436
+
+[cifar10 / resnet18 / 16 workers / IID]
+  adalocalsgd (80.32% ± 0.14) vs fedavg (80.84% ± 0.15): diff=-0.520 pts, 95% CI [-1.220, 0.180], t-test p=0.0854 (not significant), Wilcoxon p=0.2500, Cohen's d=-1.847
+  adalocalsgd (80.32% ± 0.14) vs local_100 (78.08% ± 0.16): diff=2.233 pts, 95% CI [1.621, 2.846], t-test p=0.0040 (significant), Wilcoxon p=0.2500, Cohen's d=9.055
+  fedavg (80.84% ± 0.15) vs local_100 (78.08% ± 0.16): diff=2.753 pts, 95% CI [2.474, 3.033], t-test p=0.0006 (significant), Wilcoxon p=0.2500, Cohen's d=24.496
+
+[cifar10 / resnet18 / 16 workers / Non-IID]
+  adalocalsgd (70.00% ± 6.91) vs fedavg (73.25% ± 2.73): diff=-3.257 pts, 95% CI [-13.874, 7.361], t-test p=0.3177 (not significant), Wilcoxon p=0.5000, Cohen's d=-0.762
+  adalocalsgd (70.00% ± 6.91) vs local_100 (68.93% ± 5.25): diff=1.063 pts, 95% CI [-3.352, 5.478], t-test p=0.4089 (not significant), Wilcoxon p=0.5000, Cohen's d=0.598
+  fedavg (73.25% ± 2.73) vs local_100 (68.93% ± 5.25): diff=4.320 pts, 95% CI [-2.003, 10.643], t-test p=0.0989 (not significant), Wilcoxon p=0.2500, Cohen's d=1.697
+
+[cifar10 / resnet50 / 4 workers / IID]
+  adacomm (73.14% ± 5.23) vs adalocalsgd (69.17% ± 2.92): diff=3.972 pts, 95% CI [0.013, 7.931], t-test p=0.0495 (significant), Wilcoxon p=0.0625, Cohen's d=1.246
+  adacomm (73.14% ± 5.23) vs fedavg (73.82% ± 2.66): diff=-0.678 pts, 95% CI [-6.607, 5.251], t-test p=0.7667 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.142
+  adacomm (73.14% ± 5.23) vs fednova (75.51% ± 0.93): diff=-2.370 pts, 95% CI [-8.926, 4.186], t-test p=0.3723 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.449
+  adacomm (73.14% ± 5.23) vs fedprox (73.09% ± 3.60): diff=0.058 pts, 95% CI [-5.849, 5.965], t-test p=0.9796 (not significant), Wilcoxon p=1.0000, Cohen's d=0.012
+  adacomm (73.14% ± 5.23) vs local_10 (73.80% ± 2.88): diff=-0.654 pts, 95% CI [-7.226, 5.918], t-test p=0.7960 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.124
+  adacomm (73.14% ± 5.23) vs local_100 (75.32% ± 1.69): diff=-2.178 pts, 95% CI [-8.104, 3.748], t-test p=0.3652 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.456
+  adacomm (73.14% ± 5.23) vs local_20 (73.82% ± 2.66): diff=-0.678 pts, 95% CI [-6.607, 5.251], t-test p=0.7667 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.142
+  adacomm (73.14% ± 5.23) vs local_5 (73.26% ± 4.65): diff=-0.114 pts, 95% CI [-1.125, 0.897], t-test p=0.7698 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.140
+  adacomm (73.14% ± 5.23) vs local_50 (74.15% ± 2.29): diff=-1.004 pts, 95% CI [-6.577, 4.569], t-test p=0.6432 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.224
+  adalocalsgd (69.17% ± 2.92) vs fedavg (73.82% ± 2.66): diff=-4.650 pts, 95% CI [-8.647, -0.653], t-test p=0.0320 (significant), Wilcoxon p=0.0625, Cohen's d=-1.444
+  adalocalsgd (69.17% ± 2.92) vs fednova (75.51% ± 0.93): diff=-6.342 pts, 95% CI [-10.342, -2.342], t-test p=0.0117 (significant), Wilcoxon p=0.0625, Cohen's d=-1.968
+  adalocalsgd (69.17% ± 2.92) vs fedprox (73.09% ± 3.60): diff=-3.914 pts, 95% CI [-7.741, -0.087], t-test p=0.0469 (significant), Wilcoxon p=0.1250, Cohen's d=-1.270
+  adalocalsgd (69.17% ± 2.92) vs local_10 (73.80% ± 2.88): diff=-4.626 pts, 95% CI [-7.893, -1.359], t-test p=0.0171 (significant), Wilcoxon p=0.0625, Cohen's d=-1.758
+  adalocalsgd (69.17% ± 2.92) vs local_100 (75.32% ± 1.69): diff=-6.150 pts, 95% CI [-9.987, -2.313], t-test p=0.0112 (significant), Wilcoxon p=0.0625, Cohen's d=-1.990
+  adalocalsgd (69.17% ± 2.92) vs local_20 (73.82% ± 2.66): diff=-4.650 pts, 95% CI [-8.647, -0.653], t-test p=0.0320 (significant), Wilcoxon p=0.0625, Cohen's d=-1.444
+  adalocalsgd (69.17% ± 2.92) vs local_5 (73.26% ± 4.65): diff=-4.086 pts, 95% CI [-7.129, -1.043], t-test p=0.0203 (significant), Wilcoxon p=0.0625, Cohen's d=-1.667
+  adalocalsgd (69.17% ± 2.92) vs local_50 (74.15% ± 2.29): diff=-4.976 pts, 95% CI [-8.848, -1.104], t-test p=0.0234 (significant), Wilcoxon p=0.0625, Cohen's d=-1.596
+  fedavg (73.82% ± 2.66) vs fednova (75.51% ± 0.93): diff=-1.692 pts, 95% CI [-4.795, 1.411], t-test p=0.2047 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.677
+  fedavg (73.82% ± 2.66) vs fedprox (73.09% ± 3.60): diff=0.736 pts, 95% CI [-2.800, 4.272], t-test p=0.5943 (not significant), Wilcoxon p=0.6250, Cohen's d=0.258
+  fedavg (73.82% ± 2.66) vs local_10 (73.80% ± 2.88): diff=0.024 pts, 95% CI [-5.807, 5.855], t-test p=0.9914 (not significant), Wilcoxon p=1.0000, Cohen's d=0.005
+  fedavg (73.82% ± 2.66) vs local_100 (75.32% ± 1.69): diff=-1.500 pts, 95% CI [-5.071, 2.071], t-test p=0.3083 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.522
+  fedavg (73.82% ± 2.66) vs local_20 (73.82% ± 2.66): diff=0.000 pts, 95% CI [nan, nan], t-test p=nan (not significant), Wilcoxon p=1.0000, Cohen's d=nan
+  fedavg (73.82% ± 2.66) vs local_5 (73.26% ± 4.65): diff=0.564 pts, 95% CI [-4.617, 5.745], t-test p=0.7775 (not significant), Wilcoxon p=0.6250, Cohen's d=0.135
+  fedavg (73.82% ± 2.66) vs local_50 (74.15% ± 2.29): diff=-0.326 pts, 95% CI [-5.429, 4.777], t-test p=0.8678 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.079
+  fednova (75.51% ± 0.93) vs fedprox (73.09% ± 3.60): diff=2.428 pts, 95% CI [-1.429, 6.285], t-test p=0.1554 (not significant), Wilcoxon p=0.1250, Cohen's d=0.782
+  fednova (75.51% ± 0.93) vs local_10 (73.80% ± 2.88): diff=1.716 pts, 95% CI [-2.790, 6.222], t-test p=0.3500 (not significant), Wilcoxon p=0.8125, Cohen's d=0.473
+  fednova (75.51% ± 0.93) vs local_100 (75.32% ± 1.69): diff=0.192 pts, 95% CI [-2.738, 3.122], t-test p=0.8645 (not significant), Wilcoxon p=1.0000, Cohen's d=0.081
+  fednova (75.51% ± 0.93) vs local_20 (73.82% ± 2.66): diff=1.692 pts, 95% CI [-1.411, 4.795], t-test p=0.2047 (not significant), Wilcoxon p=0.3125, Cohen's d=0.677
+  fednova (75.51% ± 0.93) vs local_5 (73.26% ± 4.65): diff=2.256 pts, 95% CI [-3.572, 8.084], t-test p=0.3430 (not significant), Wilcoxon p=0.6250, Cohen's d=0.481
+  fednova (75.51% ± 0.93) vs local_50 (74.15% ± 2.29): diff=1.366 pts, 95% CI [-2.219, 4.951], t-test p=0.3497 (not significant), Wilcoxon p=0.6250, Cohen's d=0.473
+  fedprox (73.09% ± 3.60) vs local_10 (73.80% ± 2.88): diff=-0.712 pts, 95% CI [-6.868, 5.444], t-test p=0.7642 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.144
+  fedprox (73.09% ± 3.60) vs local_100 (75.32% ± 1.69): diff=-2.236 pts, 95% CI [-8.001, 3.529], t-test p=0.3421 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.482
+  fedprox (73.09% ± 3.60) vs local_20 (73.82% ± 2.66): diff=-0.736 pts, 95% CI [-4.272, 2.800], t-test p=0.5943 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.258
+  fedprox (73.09% ± 3.60) vs local_5 (73.26% ± 4.65): diff=-0.172 pts, 95% CI [-5.174, 4.830], t-test p=0.9285 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.043
+  fedprox (73.09% ± 3.60) vs local_50 (74.15% ± 2.29): diff=-1.062 pts, 95% CI [-7.396, 5.272], t-test p=0.6658 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.208
+  local_10 (73.80% ± 2.88) vs local_100 (75.32% ± 1.69): diff=-1.524 pts, 95% CI [-5.322, 2.274], t-test p=0.3276 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.498
+  local_10 (73.80% ± 2.88) vs local_20 (73.82% ± 2.66): diff=-0.024 pts, 95% CI [-5.855, 5.807], t-test p=0.9914 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.005
+  local_10 (73.80% ± 2.88) vs local_5 (73.26% ± 4.65): diff=0.540 pts, 95% CI [-5.343, 6.423], t-test p=0.8114 (not significant), Wilcoxon p=0.8125, Cohen's d=0.114
+  local_10 (73.80% ± 2.88) vs local_50 (74.15% ± 2.29): diff=-0.350 pts, 95% CI [-3.603, 2.903], t-test p=0.7800 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.134
+  local_100 (75.32% ± 1.69) vs local_20 (73.82% ± 2.66): diff=1.500 pts, 95% CI [-2.071, 5.071], t-test p=0.3083 (not significant), Wilcoxon p=0.6250, Cohen's d=0.522
+  local_100 (75.32% ± 1.69) vs local_5 (73.26% ± 4.65): diff=2.064 pts, 95% CI [-3.334, 7.462], t-test p=0.3482 (not significant), Wilcoxon p=0.6250, Cohen's d=0.475
+  local_100 (75.32% ± 1.69) vs local_50 (74.15% ± 2.29): diff=1.174 pts, 95% CI [-0.841, 3.189], t-test p=0.1810 (not significant), Wilcoxon p=0.1875, Cohen's d=0.723
+  local_20 (73.82% ± 2.66) vs local_5 (73.26% ± 4.65): diff=0.564 pts, 95% CI [-4.617, 5.745], t-test p=0.7775 (not significant), Wilcoxon p=0.6250, Cohen's d=0.135
+  local_20 (73.82% ± 2.66) vs local_50 (74.15% ± 2.29): diff=-0.326 pts, 95% CI [-5.429, 4.777], t-test p=0.8678 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.079
+  local_5 (73.26% ± 4.65) vs local_50 (74.15% ± 2.29): diff=-0.890 pts, 95% CI [-6.073, 4.293], t-test p=0.6584 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.213
+
+[cifar10 / resnet50 / 4 workers / Non-IID]
+  adacomm (64.28% ± 11.39) vs adalocalsgd (65.43% ± 5.32): diff=-1.156 pts, 95% CI [-10.931, 8.619], t-test p=0.7591 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.147
+  adacomm (64.28% ± 11.39) vs fedavg (63.67% ± 4.58): diff=0.602 pts, 95% CI [-13.887, 15.091], t-test p=0.9137 (not significant), Wilcoxon p=0.6250, Cohen's d=0.052
+  adacomm (64.28% ± 11.39) vs fednova (63.48% ± 8.09): diff=0.796 pts, 95% CI [-16.666, 18.258], t-test p=0.9054 (not significant), Wilcoxon p=0.8125, Cohen's d=0.057
+  adacomm (64.28% ± 11.39) vs fedprox (61.46% ± 15.62): diff=2.814 pts, 95% CI [-20.966, 26.594], t-test p=0.7590 (not significant), Wilcoxon p=0.6250, Cohen's d=0.147
+  adacomm (64.28% ± 11.39) vs local_10 (68.03% ± 3.18): diff=-3.752 pts, 95% CI [-16.851, 9.347], t-test p=0.4710 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.356
+  adacomm (64.28% ± 11.39) vs local_100 (63.66% ± 9.49): diff=0.614 pts, 95% CI [-15.516, 16.744], t-test p=0.9209 (not significant), Wilcoxon p=1.0000, Cohen's d=0.047
+  adacomm (64.28% ± 11.39) vs local_20 (64.83% ± 11.45): diff=-0.552 pts, 95% CI [-20.251, 19.147], t-test p=0.9417 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.035
+  adacomm (64.28% ± 11.39) vs local_5 (64.85% ± 7.57): diff=-0.574 pts, 95% CI [-10.412, 9.264], t-test p=0.8792 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.072
+  adacomm (64.28% ± 11.39) vs local_50 (58.10% ± 6.64): diff=6.172 pts, 95% CI [-2.507, 14.851], t-test p=0.1196 (not significant), Wilcoxon p=0.1875, Cohen's d=0.883
+  adalocalsgd (65.43% ± 5.32) vs fedavg (63.67% ± 4.58): diff=1.758 pts, 95% CI [-3.272, 6.788], t-test p=0.3868 (not significant), Wilcoxon p=0.4375, Cohen's d=0.434
+  adalocalsgd (65.43% ± 5.32) vs fednova (63.48% ± 8.09): diff=1.952 pts, 95% CI [-7.839, 11.743], t-test p=0.6094 (not significant), Wilcoxon p=1.0000, Cohen's d=0.248
+  adalocalsgd (65.43% ± 5.32) vs fedprox (61.46% ± 15.62): diff=3.970 pts, 95% CI [-13.007, 20.947], t-test p=0.5516 (not significant), Wilcoxon p=0.6250, Cohen's d=0.290
+  adalocalsgd (65.43% ± 5.32) vs local_10 (68.03% ± 3.18): diff=-2.596 pts, 95% CI [-6.778, 1.586], t-test p=0.1599 (not significant), Wilcoxon p=0.2500, Cohen's d=-0.771
+  adalocalsgd (65.43% ± 5.32) vs local_100 (63.66% ± 9.49): diff=1.770 pts, 95% CI [-7.180, 10.720], t-test p=0.6121 (not significant), Wilcoxon p=0.8125, Cohen's d=0.246
+  adalocalsgd (65.43% ± 5.32) vs local_20 (64.83% ± 11.45): diff=0.604 pts, 95% CI [-11.744, 12.952], t-test p=0.8985 (not significant), Wilcoxon p=1.0000, Cohen's d=0.061
+  adalocalsgd (65.43% ± 5.32) vs local_5 (64.85% ± 7.57): diff=0.582 pts, 95% CI [-3.736, 4.900], t-test p=0.7272 (not significant), Wilcoxon p=1.0000, Cohen's d=0.167
+  adalocalsgd (65.43% ± 5.32) vs local_50 (58.10% ± 6.64): diff=7.328 pts, 95% CI [5.637, 9.019], t-test p=0.0003 (significant), Wilcoxon p=0.0625, Cohen's d=5.381
+  fedavg (63.67% ± 4.58) vs fednova (63.48% ± 8.09): diff=0.194 pts, 95% CI [-9.113, 9.501], t-test p=0.9566 (not significant), Wilcoxon p=0.6250, Cohen's d=0.026
+  fedavg (63.67% ± 4.58) vs fedprox (61.46% ± 15.62): diff=2.212 pts, 95% CI [-14.044, 18.468], t-test p=0.7248 (not significant), Wilcoxon p=0.6250, Cohen's d=0.169
+  fedavg (63.67% ± 4.58) vs local_10 (68.03% ± 3.18): diff=-4.354 pts, 95% CI [-8.744, 0.036], t-test p=0.0512 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.231
+  fedavg (63.67% ± 4.58) vs local_100 (63.66% ± 9.49): diff=0.012 pts, 95% CI [-9.746, 9.770], t-test p=0.9974 (not significant), Wilcoxon p=1.0000, Cohen's d=0.002
+  fedavg (63.67% ± 4.58) vs local_20 (64.83% ± 11.45): diff=-1.154 pts, 95% CI [-13.402, 11.094], t-test p=0.8066 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.117
+  fedavg (63.67% ± 4.58) vs local_5 (64.85% ± 7.57): diff=-1.176 pts, 95% CI [-9.166, 6.814], t-test p=0.7037 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.183
+  fedavg (63.67% ± 4.58) vs local_50 (58.10% ± 6.64): diff=5.570 pts, 95% CI [-0.806, 11.946], t-test p=0.0723 (not significant), Wilcoxon p=0.0625, Cohen's d=1.085
+  fednova (63.48% ± 8.09) vs fedprox (61.46% ± 15.62): diff=2.018 pts, 95% CI [-16.673, 20.709], t-test p=0.7793 (not significant), Wilcoxon p=1.0000, Cohen's d=0.134
+  fednova (63.48% ± 8.09) vs local_10 (68.03% ± 3.18): diff=-4.548 pts, 95% CI [-12.525, 3.429], t-test p=0.1886 (not significant), Wilcoxon p=0.1250, Cohen's d=-0.708
+  fednova (63.48% ± 8.09) vs local_100 (63.66% ± 9.49): diff=-0.182 pts, 95% CI [-10.971, 10.607], t-test p=0.9649 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.021
+  fednova (63.48% ± 8.09) vs local_20 (64.83% ± 11.45): diff=-1.348 pts, 95% CI [-13.724, 11.028], t-test p=0.7774 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.135
+  fednova (63.48% ± 8.09) vs local_5 (64.85% ± 7.57): diff=-1.370 pts, 95% CI [-13.335, 10.595], t-test p=0.7665 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.142
+  fednova (63.48% ± 8.09) vs local_50 (58.10% ± 6.64): diff=5.376 pts, 95% CI [-5.160, 15.912], t-test p=0.2295 (not significant), Wilcoxon p=0.4375, Cohen's d=0.634
+  fedprox (61.46% ± 15.62) vs local_10 (68.03% ± 3.18): diff=-6.566 pts, 95% CI [-22.885, 9.753], t-test p=0.3265 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.500
+  fedprox (61.46% ± 15.62) vs local_100 (63.66% ± 9.49): diff=-2.200 pts, 95% CI [-11.610, 7.210], t-test p=0.5517 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.290
+  fedprox (61.46% ± 15.62) vs local_20 (64.83% ± 11.45): diff=-3.366 pts, 95% CI [-10.688, 3.956], t-test p=0.2709 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.571
+  fedprox (61.46% ± 15.62) vs local_5 (64.85% ± 7.57): diff=-3.388 pts, 95% CI [-17.781, 11.005], t-test p=0.5491 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.292
+  fedprox (61.46% ± 15.62) vs local_50 (58.10% ± 6.64): diff=3.358 pts, 95% CI [-13.818, 20.534], t-test p=0.6161 (not significant), Wilcoxon p=0.6250, Cohen's d=0.243
+  local_10 (68.03% ± 3.18) vs local_100 (63.66% ± 9.49): diff=4.366 pts, 95% CI [-3.732, 12.464], t-test p=0.2088 (not significant), Wilcoxon p=0.3125, Cohen's d=0.669
+  local_10 (68.03% ± 3.18) vs local_20 (64.83% ± 11.45): diff=3.200 pts, 95% CI [-7.637, 14.037], t-test p=0.4583 (not significant), Wilcoxon p=0.8125, Cohen's d=0.367
+  local_10 (68.03% ± 3.18) vs local_5 (64.85% ± 7.57): diff=3.178 pts, 95% CI [-3.158, 9.514], t-test p=0.2362 (not significant), Wilcoxon p=0.4375, Cohen's d=0.623
+  local_10 (68.03% ± 3.18) vs local_50 (58.10% ± 6.64): diff=9.924 pts, 95% CI [4.177, 15.671], t-test p=0.0087 (significant), Wilcoxon p=0.0625, Cohen's d=2.144
+  local_100 (63.66% ± 9.49) vs local_20 (64.83% ± 11.45): diff=-1.166 pts, 95% CI [-4.783, 2.451], t-test p=0.4213 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.400
+  local_100 (63.66% ± 9.49) vs local_5 (64.85% ± 7.57): diff=-1.188 pts, 95% CI [-7.850, 5.474], t-test p=0.6465 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.221
+  local_100 (63.66% ± 9.49) vs local_50 (58.10% ± 6.64): diff=5.558 pts, 95% CI [-3.697, 14.813], t-test p=0.1708 (not significant), Wilcoxon p=0.1875, Cohen's d=0.746
+  local_20 (64.83% ± 11.45) vs local_5 (64.85% ± 7.57): diff=-0.022 pts, 95% CI [-10.228, 10.184], t-test p=0.9955 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.003
+  local_20 (64.83% ± 11.45) vs local_50 (58.10% ± 6.64): diff=6.724 pts, 95% CI [-6.056, 19.504], t-test p=0.2179 (not significant), Wilcoxon p=0.3125, Cohen's d=0.653
+  local_5 (64.85% ± 7.57) vs local_50 (58.10% ± 6.64): diff=6.746 pts, 95% CI [2.729, 10.763], t-test p=0.0096 (significant), Wilcoxon p=0.0625, Cohen's d=2.085
+
+[cifar100 / resnet18 / 4 workers / IID]
+  adacomm (54.39% ± 0.16) vs adalocalsgd (54.16% ± 0.63): diff=0.226 pts, 95% CI [-0.661, 1.113], t-test p=0.5184 (not significant), Wilcoxon p=0.8125, Cohen's d=0.316
+  adacomm (54.39% ± 0.16) vs fedavg (53.72% ± 0.48): diff=0.668 pts, 95% CI [-0.022, 1.358], t-test p=0.0547 (not significant), Wilcoxon p=0.0625, Cohen's d=1.203
+  adacomm (54.39% ± 0.16) vs fednova (54.06% ± 0.56): diff=0.334 pts, 95% CI [-0.416, 1.084], t-test p=0.2841 (not significant), Wilcoxon p=0.3125, Cohen's d=0.553
+  adacomm (54.39% ± 0.16) vs fedprox (54.26% ± 0.30): diff=0.132 pts, 95% CI [-0.375, 0.639], t-test p=0.5101 (not significant), Wilcoxon p=0.6250, Cohen's d=0.323
+  adacomm (54.39% ± 0.16) vs local_10 (54.03% ± 0.41): diff=0.356 pts, 95% CI [-0.237, 0.949], t-test p=0.1711 (not significant), Wilcoxon p=0.3125, Cohen's d=0.745
+  adacomm (54.39% ± 0.16) vs local_100 (53.94% ± 0.38): diff=0.446 pts, 95% CI [-0.076, 0.968], t-test p=0.0766 (not significant), Wilcoxon p=0.1250, Cohen's d=1.061
+  adacomm (54.39% ± 0.16) vs local_20 (53.72% ± 0.48): diff=0.668 pts, 95% CI [-0.022, 1.358], t-test p=0.0547 (not significant), Wilcoxon p=0.0625, Cohen's d=1.203
+  adacomm (54.39% ± 0.16) vs local_5 (54.14% ± 0.25): diff=0.252 pts, 95% CI [0.103, 0.401], t-test p=0.0094 (significant), Wilcoxon p=0.0625, Cohen's d=2.099
+  adacomm (54.39% ± 0.16) vs local_50 (54.47% ± 0.30): diff=-0.076 pts, 95% CI [-0.506, 0.354], t-test p=0.6490 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.220
+  adalocalsgd (54.16% ± 0.63) vs fedavg (53.72% ± 0.48): diff=0.442 pts, 95% CI [-0.429, 1.313], t-test p=0.2315 (not significant), Wilcoxon p=0.4375, Cohen's d=0.630
+  adalocalsgd (54.16% ± 0.63) vs fednova (54.06% ± 0.56): diff=0.108 pts, 95% CI [-1.023, 1.239], t-test p=0.8041 (not significant), Wilcoxon p=0.8125, Cohen's d=0.119
+  adalocalsgd (54.16% ± 0.63) vs fedprox (54.26% ± 0.30): diff=-0.094 pts, 95% CI [-0.999, 0.811], t-test p=0.7875 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.129
+  adalocalsgd (54.16% ± 0.63) vs local_10 (54.03% ± 0.41): diff=0.130 pts, 95% CI [-0.760, 1.020], t-test p=0.7058 (not significant), Wilcoxon p=0.8125, Cohen's d=0.181
+  adalocalsgd (54.16% ± 0.63) vs local_100 (53.94% ± 0.38): diff=0.220 pts, 95% CI [-0.928, 1.368], t-test p=0.6227 (not significant), Wilcoxon p=0.8750, Cohen's d=0.238
+  adalocalsgd (54.16% ± 0.63) vs local_20 (53.72% ± 0.48): diff=0.442 pts, 95% CI [-0.429, 1.313], t-test p=0.2315 (not significant), Wilcoxon p=0.4375, Cohen's d=0.630
+  adalocalsgd (54.16% ± 0.63) vs local_5 (54.14% ± 0.25): diff=0.026 pts, 95% CI [-0.931, 0.983], t-test p=0.9435 (not significant), Wilcoxon p=1.0000, Cohen's d=0.034
+  adalocalsgd (54.16% ± 0.63) vs local_50 (54.47% ± 0.30): diff=-0.302 pts, 95% CI [-1.073, 0.469], t-test p=0.3377 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.487
+  fedavg (53.72% ± 0.48) vs fednova (54.06% ± 0.56): diff=-0.334 pts, 95% CI [-0.729, 0.061], t-test p=0.0786 (not significant), Wilcoxon p=0.1250, Cohen's d=-1.050
+  fedavg (53.72% ± 0.48) vs fedprox (54.26% ± 0.30): diff=-0.536 pts, 95% CI [-0.858, -0.214], t-test p=0.0099 (significant), Wilcoxon p=0.0625, Cohen's d=-2.068
+  fedavg (53.72% ± 0.48) vs local_10 (54.03% ± 0.41): diff=-0.312 pts, 95% CI [-0.856, 0.232], t-test p=0.1867 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.712
+  fedavg (53.72% ± 0.48) vs local_100 (53.94% ± 0.38): diff=-0.222 pts, 95% CI [-0.815, 0.371], t-test p=0.3573 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.465
+  fedavg (53.72% ± 0.48) vs local_20 (53.72% ± 0.48): diff=0.000 pts, 95% CI [nan, nan], t-test p=nan (not significant), Wilcoxon p=1.0000, Cohen's d=nan
+  fedavg (53.72% ± 0.48) vs local_5 (54.14% ± 0.25): diff=-0.416 pts, 95% CI [-1.191, 0.359], t-test p=0.2103 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.667
+  fedavg (53.72% ± 0.48) vs local_50 (54.47% ± 0.30): diff=-0.744 pts, 95% CI [-1.337, -0.151], t-test p=0.0252 (significant), Wilcoxon p=0.1250, Cohen's d=-1.558
+  fednova (54.06% ± 0.56) vs fedprox (54.26% ± 0.30): diff=-0.202 pts, 95% CI [-0.649, 0.245], t-test p=0.2780 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.561
+  fednova (54.06% ± 0.56) vs local_10 (54.03% ± 0.41): diff=0.022 pts, 95% CI [-0.399, 0.443], t-test p=0.8916 (not significant), Wilcoxon p=0.8750, Cohen's d=0.065
+  fednova (54.06% ± 0.56) vs local_100 (53.94% ± 0.38): diff=0.112 pts, 95% CI [-0.314, 0.538], t-test p=0.5063 (not significant), Wilcoxon p=0.4375, Cohen's d=0.326
+  fednova (54.06% ± 0.56) vs local_20 (53.72% ± 0.48): diff=0.334 pts, 95% CI [-0.061, 0.729], t-test p=0.0786 (not significant), Wilcoxon p=0.1250, Cohen's d=1.050
+  fednova (54.06% ± 0.56) vs local_5 (54.14% ± 0.25): diff=-0.082 pts, 95% CI [-0.939, 0.775], t-test p=0.8037 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.119
+  fednova (54.06% ± 0.56) vs local_50 (54.47% ± 0.30): diff=-0.410 pts, 95% CI [-0.975, 0.155], t-test p=0.1140 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.902
+  fedprox (54.26% ± 0.30) vs local_10 (54.03% ± 0.41): diff=0.224 pts, 95% CI [-0.235, 0.683], t-test p=0.2468 (not significant), Wilcoxon p=0.6250, Cohen's d=0.606
+  fedprox (54.26% ± 0.30) vs local_100 (53.94% ± 0.38): diff=0.314 pts, 95% CI [-0.048, 0.676], t-test p=0.0736 (not significant), Wilcoxon p=0.1250, Cohen's d=1.077
+  fedprox (54.26% ± 0.30) vs local_20 (53.72% ± 0.48): diff=0.536 pts, 95% CI [0.214, 0.858], t-test p=0.0099 (significant), Wilcoxon p=0.0625, Cohen's d=2.068
+  fedprox (54.26% ± 0.30) vs local_5 (54.14% ± 0.25): diff=0.120 pts, 95% CI [-0.484, 0.724], t-test p=0.6108 (not significant), Wilcoxon p=0.6250, Cohen's d=0.247
+  fedprox (54.26% ± 0.30) vs local_50 (54.47% ± 0.30): diff=-0.208 pts, 95% CI [-0.700, 0.284], t-test p=0.3054 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.525
+  local_10 (54.03% ± 0.41) vs local_100 (53.94% ± 0.38): diff=0.090 pts, 95% CI [-0.323, 0.503], t-test p=0.5778 (not significant), Wilcoxon p=0.8125, Cohen's d=0.271
+  local_10 (54.03% ± 0.41) vs local_20 (53.72% ± 0.48): diff=0.312 pts, 95% CI [-0.232, 0.856], t-test p=0.1867 (not significant), Wilcoxon p=0.1875, Cohen's d=0.712
+  local_10 (54.03% ± 0.41) vs local_5 (54.14% ± 0.25): diff=-0.104 pts, 95% CI [-0.843, 0.635], t-test p=0.7158 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.175
+  local_10 (54.03% ± 0.41) vs local_50 (54.47% ± 0.30): diff=-0.432 pts, 95% CI [-0.659, -0.205], t-test p=0.0061 (significant), Wilcoxon p=0.0625, Cohen's d=-2.365
+  local_100 (53.94% ± 0.38) vs local_20 (53.72% ± 0.48): diff=0.222 pts, 95% CI [-0.371, 0.815], t-test p=0.3573 (not significant), Wilcoxon p=0.6250, Cohen's d=0.465
+  local_100 (53.94% ± 0.38) vs local_5 (54.14% ± 0.25): diff=-0.194 pts, 95% CI [-0.822, 0.434], t-test p=0.4396 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.383
+  local_100 (53.94% ± 0.38) vs local_50 (54.47% ± 0.30): diff=-0.522 pts, 95% CI [-1.005, -0.039], t-test p=0.0400 (significant), Wilcoxon p=0.0625, Cohen's d=-1.341
+  local_20 (53.72% ± 0.48) vs local_5 (54.14% ± 0.25): diff=-0.416 pts, 95% CI [-1.191, 0.359], t-test p=0.2103 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.667
+  local_20 (53.72% ± 0.48) vs local_50 (54.47% ± 0.30): diff=-0.744 pts, 95% CI [-1.337, -0.151], t-test p=0.0252 (significant), Wilcoxon p=0.1250, Cohen's d=-1.558
+  local_5 (54.14% ± 0.25) vs local_50 (54.47% ± 0.30): diff=-0.328 pts, 95% CI [-0.902, 0.246], t-test p=0.1878 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.710
+
+[cifar100 / resnet18 / 4 workers / Non-IID]
+  adacomm (53.25% ± 0.39) vs adalocalsgd (52.95% ± 0.42): diff=0.302 pts, 95% CI [-0.433, 1.037], t-test p=0.3177 (not significant), Wilcoxon p=0.6250, Cohen's d=0.510
+  adacomm (53.25% ± 0.39) vs fedavg (53.22% ± 0.96): diff=0.028 pts, 95% CI [-1.252, 1.308], t-test p=0.9545 (not significant), Wilcoxon p=1.0000, Cohen's d=0.027
+  adacomm (53.25% ± 0.39) vs fednova (53.20% ± 0.68): diff=0.046 pts, 95% CI [-0.886, 0.978], t-test p=0.8976 (not significant), Wilcoxon p=0.8125, Cohen's d=0.061
+  adacomm (53.25% ± 0.39) vs fedprox (53.13% ± 0.21): diff=0.120 pts, 95% CI [-0.569, 0.809], t-test p=0.6538 (not significant), Wilcoxon p=0.6250, Cohen's d=0.216
+  adacomm (53.25% ± 0.39) vs local_10 (53.24% ± 0.47): diff=0.006 pts, 95% CI [-0.924, 0.936], t-test p=0.9866 (not significant), Wilcoxon p=1.0000, Cohen's d=0.008
+  adacomm (53.25% ± 0.39) vs local_100 (52.33% ± 0.46): diff=0.914 pts, 95% CI [0.358, 1.470], t-test p=0.0103 (significant), Wilcoxon p=0.0625, Cohen's d=2.041
+  adacomm (53.25% ± 0.39) vs local_20 (53.38% ± 0.51): diff=-0.130 pts, 95% CI [-0.905, 0.645], t-test p=0.6658 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.208
+  adacomm (53.25% ± 0.39) vs local_5 (52.66% ± 0.79): diff=0.592 pts, 95% CI [-0.447, 1.631], t-test p=0.1890 (not significant), Wilcoxon p=0.3125, Cohen's d=0.707
+  adacomm (53.25% ± 0.39) vs local_50 (53.06% ± 0.36): diff=0.192 pts, 95% CI [-0.351, 0.735], t-test p=0.3819 (not significant), Wilcoxon p=0.6250, Cohen's d=0.439
+  adalocalsgd (52.95% ± 0.42) vs fedavg (53.22% ± 0.96): diff=-0.274 pts, 95% CI [-1.724, 1.176], t-test p=0.6276 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.235
+  adalocalsgd (52.95% ± 0.42) vs fednova (53.20% ± 0.68): diff=-0.256 pts, 95% CI [-1.192, 0.680], t-test p=0.4897 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.340
+  adalocalsgd (52.95% ± 0.42) vs fedprox (53.13% ± 0.21): diff=-0.182 pts, 95% CI [-0.641, 0.277], t-test p=0.3325 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.493
+  adalocalsgd (52.95% ± 0.42) vs local_10 (53.24% ± 0.47): diff=-0.296 pts, 95% CI [-0.777, 0.185], t-test p=0.1627 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.764
+  adalocalsgd (52.95% ± 0.42) vs local_100 (52.33% ± 0.46): diff=0.612 pts, 95% CI [-0.169, 1.393], t-test p=0.0953 (not significant), Wilcoxon p=0.1250, Cohen's d=0.973
+  adalocalsgd (52.95% ± 0.42) vs local_20 (53.38% ± 0.51): diff=-0.432 pts, 95% CI [-0.823, -0.041], t-test p=0.0375 (significant), Wilcoxon p=0.0625, Cohen's d=-1.371
+  adalocalsgd (52.95% ± 0.42) vs local_5 (52.66% ± 0.79): diff=0.290 pts, 95% CI [-0.248, 0.828], t-test p=0.2085 (not significant), Wilcoxon p=0.1250, Cohen's d=0.670
+  adalocalsgd (52.95% ± 0.42) vs local_50 (53.06% ± 0.36): diff=-0.110 pts, 95% CI [-0.819, 0.599], t-test p=0.6889 (not significant), Wilcoxon p=0.6875, Cohen's d=-0.193
+  fedavg (53.22% ± 0.96) vs fednova (53.20% ± 0.68): diff=0.018 pts, 95% CI [-0.701, 0.737], t-test p=0.9479 (not significant), Wilcoxon p=0.6250, Cohen's d=0.031
+  fedavg (53.22% ± 0.96) vs fedprox (53.13% ± 0.21): diff=0.092 pts, 95% CI [-1.290, 1.474], t-test p=0.8623 (not significant), Wilcoxon p=0.8125, Cohen's d=0.083
+  fedavg (53.22% ± 0.96) vs local_10 (53.24% ± 0.47): diff=-0.022 pts, 95% CI [-1.193, 1.149], t-test p=0.9609 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.023
+  fedavg (53.22% ± 0.96) vs local_100 (52.33% ± 0.46): diff=0.886 pts, 95% CI [0.106, 1.666], t-test p=0.0344 (significant), Wilcoxon p=0.0625, Cohen's d=1.410
+  fedavg (53.22% ± 0.96) vs local_20 (53.38% ± 0.51): diff=-0.158 pts, 95% CI [-1.412, 1.096], t-test p=0.7441 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.156
+  fedavg (53.22% ± 0.96) vs local_5 (52.66% ± 0.79): diff=0.564 pts, 95% CI [-1.186, 2.314], t-test p=0.4214 (not significant), Wilcoxon p=0.4375, Cohen's d=0.400
+  fedavg (53.22% ± 0.96) vs local_50 (53.06% ± 0.36): diff=0.164 pts, 95% CI [-0.813, 1.141], t-test p=0.6654 (not significant), Wilcoxon p=0.6250, Cohen's d=0.208
+  fednova (53.20% ± 0.68) vs fedprox (53.13% ± 0.21): diff=0.074 pts, 95% CI [-0.896, 1.044], t-test p=0.8426 (not significant), Wilcoxon p=0.6250, Cohen's d=0.095
+  fednova (53.20% ± 0.68) vs local_10 (53.24% ± 0.47): diff=-0.040 pts, 95% CI [-0.698, 0.618], t-test p=0.8742 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.075
+  fednova (53.20% ± 0.68) vs local_100 (52.33% ± 0.46): diff=0.868 pts, 95% CI [0.330, 1.406], t-test p=0.0110 (significant), Wilcoxon p=0.0625, Cohen's d=2.005
+  fednova (53.20% ± 0.68) vs local_20 (53.38% ± 0.51): diff=-0.176 pts, 95% CI [-1.049, 0.697], t-test p=0.6055 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.250
+  fednova (53.20% ± 0.68) vs local_5 (52.66% ± 0.79): diff=0.546 pts, 95% CI [-0.547, 1.639], t-test p=0.2377 (not significant), Wilcoxon p=0.3125, Cohen's d=0.620
+  fednova (53.20% ± 0.68) vs local_50 (53.06% ± 0.36): diff=0.146 pts, 95% CI [-0.343, 0.635], t-test p=0.4536 (not significant), Wilcoxon p=0.4375, Cohen's d=0.371
+  fedprox (53.13% ± 0.21) vs local_10 (53.24% ± 0.47): diff=-0.114 pts, 95% CI [-0.638, 0.410], t-test p=0.5787 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.270
+  fedprox (53.13% ± 0.21) vs local_100 (52.33% ± 0.46): diff=0.794 pts, 95% CI [-0.006, 1.594], t-test p=0.0511 (not significant), Wilcoxon p=0.0625, Cohen's d=1.233
+  fedprox (53.13% ± 0.21) vs local_20 (53.38% ± 0.51): diff=-0.250 pts, 95% CI [-0.942, 0.442], t-test p=0.3728 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.448
+  fedprox (53.13% ± 0.21) vs local_5 (52.66% ± 0.79): diff=0.472 pts, 95% CI [-0.422, 1.366], t-test p=0.2167 (not significant), Wilcoxon p=0.3125, Cohen's d=0.655
+  fedprox (53.13% ± 0.21) vs local_50 (53.06% ± 0.36): diff=0.072 pts, 95% CI [-0.527, 0.671], t-test p=0.7554 (not significant), Wilcoxon p=0.8125, Cohen's d=0.149
+  local_10 (53.24% ± 0.47) vs local_100 (52.33% ± 0.46): diff=0.908 pts, 95% CI [0.168, 1.648], t-test p=0.0272 (significant), Wilcoxon p=0.0625, Cohen's d=1.523
+  local_10 (53.24% ± 0.47) vs local_20 (53.38% ± 0.51): diff=-0.136 pts, 95% CI [-0.727, 0.455], t-test p=0.5578 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.286
+  local_10 (53.24% ± 0.47) vs local_5 (52.66% ± 0.79): diff=0.586 pts, 95% CI [-0.184, 1.356], t-test p=0.1020 (not significant), Wilcoxon p=0.0625, Cohen's d=0.945
+  local_10 (53.24% ± 0.47) vs local_50 (53.06% ± 0.36): diff=0.186 pts, 95% CI [-0.401, 0.773], t-test p=0.4286 (not significant), Wilcoxon p=0.4375, Cohen's d=0.393
+  local_100 (52.33% ± 0.46) vs local_20 (53.38% ± 0.51): diff=-1.044 pts, 95% CI [-1.660, -0.428], t-test p=0.0093 (significant), Wilcoxon p=0.0625, Cohen's d=-2.103
+  local_100 (52.33% ± 0.46) vs local_5 (52.66% ± 0.79): diff=-0.322 pts, 95% CI [-1.443, 0.799], t-test p=0.4696 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.357
+  local_100 (52.33% ± 0.46) vs local_50 (53.06% ± 0.36): diff=-0.722 pts, 95% CI [-1.179, -0.265], t-test p=0.0118 (significant), Wilcoxon p=0.0625, Cohen's d=-1.964
+  local_20 (53.38% ± 0.51) vs local_5 (52.66% ± 0.79): diff=0.722 pts, 95% CI [-0.070, 1.514], t-test p=0.0645 (not significant), Wilcoxon p=0.0625, Cohen's d=1.132
+  local_20 (53.38% ± 0.51) vs local_50 (53.06% ± 0.36): diff=0.322 pts, 95% CI [-0.459, 1.103], t-test p=0.3164 (not significant), Wilcoxon p=0.4375, Cohen's d=0.512
+  local_5 (52.66% ± 0.79) vs local_50 (53.06% ± 0.36): diff=-0.400 pts, 95% CI [-1.368, 0.568], t-test p=0.3151 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.513
+
+[cifar100 / resnet50 / 4 workers / IID]
+  adacomm (43.46% ± 2.88) vs adalocalsgd (43.15% ± 1.22): diff=0.308 pts, 95% CI [-4.458, 5.074], t-test p=0.8663 (not significant), Wilcoxon p=1.0000, Cohen's d=0.080
+  adacomm (43.46% ± 2.88) vs fedavg (43.49% ± 2.60): diff=-0.034 pts, 95% CI [-5.669, 5.601], t-test p=0.9874 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.007
+  adacomm (43.46% ± 2.88) vs fednova (43.12% ± 2.17): diff=0.338 pts, 95% CI [-4.500, 5.176], t-test p=0.8556 (not significant), Wilcoxon p=1.0000, Cohen's d=0.087
+  adacomm (43.46% ± 2.88) vs fedprox (42.10% ± 3.38): diff=1.352 pts, 95% CI [-3.116, 5.820], t-test p=0.4481 (not significant), Wilcoxon p=0.4375, Cohen's d=0.376
+  adacomm (43.46% ± 2.88) vs local_10 (43.40% ± 1.62): diff=0.054 pts, 95% CI [-3.924, 4.032], t-test p=0.9717 (not significant), Wilcoxon p=1.0000, Cohen's d=0.017
+  adacomm (43.46% ± 2.88) vs local_100 (44.69% ± 1.26): diff=-1.234 pts, 95% CI [-4.912, 2.444], t-test p=0.4043 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.417
+  adacomm (43.46% ± 2.88) vs local_20 (43.49% ± 2.60): diff=-0.034 pts, 95% CI [-5.669, 5.601], t-test p=0.9874 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.007
+  adacomm (43.46% ± 2.88) vs local_5 (42.66% ± 2.77): diff=0.800 pts, 95% CI [0.137, 1.463], t-test p=0.0285 (significant), Wilcoxon p=0.1250, Cohen's d=1.499
+  adacomm (43.46% ± 2.88) vs local_50 (43.25% ± 2.98): diff=0.208 pts, 95% CI [-2.495, 2.911], t-test p=0.8413 (not significant), Wilcoxon p=1.0000, Cohen's d=0.096
+  adalocalsgd (43.15% ± 1.22) vs fedavg (43.49% ± 2.60): diff=-0.342 pts, 95% CI [-4.254, 3.570], t-test p=0.8202 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.109
+  adalocalsgd (43.15% ± 1.22) vs fednova (43.12% ± 2.17): diff=0.030 pts, 95% CI [-2.918, 2.978], t-test p=0.9788 (not significant), Wilcoxon p=0.6250, Cohen's d=0.013
+  adalocalsgd (43.15% ± 1.22) vs fedprox (42.10% ± 3.38): diff=1.044 pts, 95% CI [-3.272, 5.360], t-test p=0.5386 (not significant), Wilcoxon p=0.8125, Cohen's d=0.300
+  adalocalsgd (43.15% ± 1.22) vs local_10 (43.40% ± 1.62): diff=-0.254 pts, 95% CI [-3.051, 2.543], t-test p=0.8134 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.113
+  adalocalsgd (43.15% ± 1.22) vs local_100 (44.69% ± 1.26): diff=-1.542 pts, 95% CI [-4.107, 1.023], t-test p=0.1705 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.746
+  adalocalsgd (43.15% ± 1.22) vs local_20 (43.49% ± 2.60): diff=-0.342 pts, 95% CI [-4.254, 3.570], t-test p=0.8202 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.109
+  adalocalsgd (43.15% ± 1.22) vs local_5 (42.66% ± 2.77): diff=0.492 pts, 95% CI [-4.013, 4.997], t-test p=0.7768 (not significant), Wilcoxon p=1.0000, Cohen's d=0.136
+  adalocalsgd (43.15% ± 1.22) vs local_50 (43.25% ± 2.98): diff=-0.100 pts, 95% CI [-4.962, 4.762], t-test p=0.9572 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.026
+  fedavg (43.49% ± 2.60) vs fednova (43.12% ± 2.17): diff=0.372 pts, 95% CI [-2.862, 3.606], t-test p=0.7654 (not significant), Wilcoxon p=0.8125, Cohen's d=0.143
+  fedavg (43.49% ± 2.60) vs fedprox (42.10% ± 3.38): diff=1.386 pts, 95% CI [-5.909, 8.681], t-test p=0.6257 (not significant), Wilcoxon p=0.8125, Cohen's d=0.236
+  fedavg (43.49% ± 2.60) vs local_10 (43.40% ± 1.62): diff=0.088 pts, 95% CI [-2.252, 2.428], t-test p=0.9219 (not significant), Wilcoxon p=0.8125, Cohen's d=0.047
+  fedavg (43.49% ± 2.60) vs local_100 (44.69% ± 1.26): diff=-1.200 pts, 95% CI [-3.625, 1.225], t-test p=0.2415 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.614
+  fedavg (43.49% ± 2.60) vs local_20 (43.49% ± 2.60): diff=0.000 pts, 95% CI [nan, nan], t-test p=nan (not significant), Wilcoxon p=1.0000, Cohen's d=nan
+  fedavg (43.49% ± 2.60) vs local_5 (42.66% ± 2.77): diff=0.834 pts, 95% CI [-4.956, 6.624], t-test p=0.7096 (not significant), Wilcoxon p=1.0000, Cohen's d=0.179
+  fedavg (43.49% ± 2.60) vs local_50 (43.25% ± 2.98): diff=0.242 pts, 95% CI [-3.962, 4.446], t-test p=0.8808 (not significant), Wilcoxon p=1.0000, Cohen's d=0.071
+  fednova (43.12% ± 2.17) vs fedprox (42.10% ± 3.38): diff=1.014 pts, 95% CI [-5.279, 7.307], t-test p=0.6777 (not significant), Wilcoxon p=0.8125, Cohen's d=0.200
+  fednova (43.12% ± 2.17) vs local_10 (43.40% ± 1.62): diff=-0.284 pts, 95% CI [-3.141, 2.573], t-test p=0.7962 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.123
+  fednova (43.12% ± 2.17) vs local_100 (44.69% ± 1.26): diff=-1.572 pts, 95% CI [-4.485, 1.341], t-test p=0.2084 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.670
+  fednova (43.12% ± 2.17) vs local_20 (43.49% ± 2.60): diff=-0.372 pts, 95% CI [-3.606, 2.862], t-test p=0.7654 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.143
+  fednova (43.12% ± 2.17) vs local_5 (42.66% ± 2.77): diff=0.462 pts, 95% CI [-4.199, 5.123], t-test p=0.7968 (not significant), Wilcoxon p=0.8125, Cohen's d=0.123
+  fednova (43.12% ± 2.17) vs local_50 (43.25% ± 2.98): diff=-0.130 pts, 95% CI [-3.836, 3.576], t-test p=0.9271 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.044
+  fedprox (42.10% ± 3.38) vs local_10 (43.40% ± 1.62): diff=-1.298 pts, 95% CI [-7.197, 4.601], t-test p=0.5743 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.273
+  fedprox (42.10% ± 3.38) vs local_100 (44.69% ± 1.26): diff=-2.586 pts, 95% CI [-8.017, 2.845], t-test p=0.2567 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.591
+  fedprox (42.10% ± 3.38) vs local_20 (43.49% ± 2.60): diff=-1.386 pts, 95% CI [-8.681, 5.909], t-test p=0.6257 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.236
+  fedprox (42.10% ± 3.38) vs local_5 (42.66% ± 2.77): diff=-0.552 pts, 95% CI [-4.596, 3.492], t-test p=0.7240 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.169
+  fedprox (42.10% ± 3.38) vs local_50 (43.25% ± 2.98): diff=-1.144 pts, 95% CI [-7.716, 5.428], t-test p=0.6541 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.216
+  local_10 (43.40% ± 1.62) vs local_100 (44.69% ± 1.26): diff=-1.288 pts, 95% CI [-1.848, -0.728], t-test p=0.0031 (significant), Wilcoxon p=0.0625, Cohen's d=-2.855
+  local_10 (43.40% ± 1.62) vs local_20 (43.49% ± 2.60): diff=-0.088 pts, 95% CI [-2.428, 2.252], t-test p=0.9219 (not significant), Wilcoxon p=0.8125, Cohen's d=-0.047
+  local_10 (43.40% ± 1.62) vs local_5 (42.66% ± 2.77): diff=0.746 pts, 95% CI [-3.350, 4.842], t-test p=0.6397 (not significant), Wilcoxon p=1.0000, Cohen's d=0.226
+  local_10 (43.40% ± 1.62) vs local_50 (43.25% ± 2.98): diff=0.154 pts, 95% CI [-2.694, 3.002], t-test p=0.8879 (not significant), Wilcoxon p=1.0000, Cohen's d=0.067
+  local_100 (44.69% ± 1.26) vs local_20 (43.49% ± 2.60): diff=1.200 pts, 95% CI [-1.225, 3.625], t-test p=0.2415 (not significant), Wilcoxon p=0.4375, Cohen's d=0.614
+  local_100 (44.69% ± 1.26) vs local_5 (42.66% ± 2.77): diff=2.034 pts, 95% CI [-1.748, 5.816], t-test p=0.2096 (not significant), Wilcoxon p=0.3125, Cohen's d=0.668
+  local_100 (44.69% ± 1.26) vs local_50 (43.25% ± 2.98): diff=1.442 pts, 95% CI [-1.466, 4.350], t-test p=0.2407 (not significant), Wilcoxon p=0.3125, Cohen's d=0.616
+  local_20 (43.49% ± 2.60) vs local_5 (42.66% ± 2.77): diff=0.834 pts, 95% CI [-4.956, 6.624], t-test p=0.7096 (not significant), Wilcoxon p=1.0000, Cohen's d=0.179
+  local_20 (43.49% ± 2.60) vs local_50 (43.25% ± 2.98): diff=0.242 pts, 95% CI [-3.962, 4.446], t-test p=0.8808 (not significant), Wilcoxon p=1.0000, Cohen's d=0.071
+  local_5 (42.66% ± 2.77) vs local_50 (43.25% ± 2.98): diff=-0.592 pts, 95% CI [-3.608, 2.424], t-test p=0.6148 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.244
+
+[cifar100 / resnet50 / 4 workers / Non-IID]
+  adacomm (43.16% ± 3.08) vs adalocalsgd (38.78% ± 3.74): diff=4.380 pts, 95% CI [0.240, 8.520], t-test p=0.0425 (significant), Wilcoxon p=0.0625, Cohen's d=1.314
+  adacomm (43.16% ± 3.08) vs fedavg (41.70% ± 2.17): diff=1.462 pts, 95% CI [-2.735, 5.659], t-test p=0.3882 (not significant), Wilcoxon p=0.4375, Cohen's d=0.433
+  adacomm (43.16% ± 3.08) vs fednova (43.11% ± 2.38): diff=0.048 pts, 95% CI [-4.406, 4.502], t-test p=0.9776 (not significant), Wilcoxon p=0.6250, Cohen's d=0.013
+  adacomm (43.16% ± 3.08) vs fedprox (42.67% ± 1.47): diff=0.492 pts, 95% CI [-3.726, 4.710], t-test p=0.7623 (not significant), Wilcoxon p=0.6250, Cohen's d=0.145
+  adacomm (43.16% ± 3.08) vs local_10 (40.57% ± 2.16): diff=2.586 pts, 95% CI [-1.581, 6.753], t-test p=0.1600 (not significant), Wilcoxon p=0.1250, Cohen's d=0.771
+  adacomm (43.16% ± 3.08) vs local_100 (40.88% ± 3.18): diff=2.276 pts, 95% CI [-4.762, 9.314], t-test p=0.4200 (not significant), Wilcoxon p=0.4375, Cohen's d=0.402
+  adacomm (43.16% ± 3.08) vs local_20 (40.99% ± 3.84): diff=2.166 pts, 95% CI [-4.882, 9.214], t-test p=0.4416 (not significant), Wilcoxon p=0.4375, Cohen's d=0.382
+  adacomm (43.16% ± 3.08) vs local_5 (42.28% ± 3.36): diff=0.874 pts, 95% CI [0.012, 1.736], t-test p=0.0480 (significant), Wilcoxon p=0.0625, Cohen's d=1.259
+  adacomm (43.16% ± 3.08) vs local_50 (41.63% ± 2.17): diff=1.530 pts, 95% CI [-3.412, 6.472], t-test p=0.4385 (not significant), Wilcoxon p=0.4375, Cohen's d=0.384
+  adalocalsgd (38.78% ± 3.74) vs fedavg (41.70% ± 2.17): diff=-2.918 pts, 95% CI [-5.915, 0.079], t-test p=0.0539 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.209
+  adalocalsgd (38.78% ± 3.74) vs fednova (43.11% ± 2.38): diff=-4.332 pts, 95% CI [-7.939, -0.725], t-test p=0.0290 (significant), Wilcoxon p=0.1250, Cohen's d=-1.491
+  adalocalsgd (38.78% ± 3.74) vs fedprox (42.67% ± 1.47): diff=-3.888 pts, 95% CI [-7.753, -0.023], t-test p=0.0491 (significant), Wilcoxon p=0.1250, Cohen's d=-1.249
+  adalocalsgd (38.78% ± 3.74) vs local_10 (40.57% ± 2.16): diff=-1.794 pts, 95% CI [-6.954, 3.366], t-test p=0.3890 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.432
+  adalocalsgd (38.78% ± 3.74) vs local_100 (40.88% ± 3.18): diff=-2.104 pts, 95% CI [-10.019, 5.811], t-test p=0.5014 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.330
+  adalocalsgd (38.78% ± 3.74) vs local_20 (40.99% ± 3.84): diff=-2.214 pts, 95% CI [-10.417, 5.989], t-test p=0.4953 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.335
+  adalocalsgd (38.78% ± 3.74) vs local_5 (42.28% ± 3.36): diff=-3.506 pts, 95% CI [-7.067, 0.055], t-test p=0.0523 (not significant), Wilcoxon p=0.0625, Cohen's d=-1.222
+  adalocalsgd (38.78% ± 3.74) vs local_50 (41.63% ± 2.17): diff=-2.850 pts, 95% CI [-9.101, 3.401], t-test p=0.2743 (not significant), Wilcoxon p=0.3125, Cohen's d=-0.566
+  fedavg (41.70% ± 2.17) vs fednova (43.11% ± 2.38): diff=-1.414 pts, 95% CI [-3.097, 0.269], t-test p=0.0800 (not significant), Wilcoxon p=0.1250, Cohen's d=-1.043
+  fedavg (41.70% ± 2.17) vs fedprox (42.67% ± 1.47): diff=-0.970 pts, 95% CI [-2.500, 0.560], t-test p=0.1531 (not significant), Wilcoxon p=0.1875, Cohen's d=-0.787
+  fedavg (41.70% ± 2.17) vs local_10 (40.57% ± 2.16): diff=1.124 pts, 95% CI [-3.559, 5.807], t-test p=0.5416 (not significant), Wilcoxon p=0.6250, Cohen's d=0.298
+  fedavg (41.70% ± 2.17) vs local_100 (40.88% ± 3.18): diff=0.814 pts, 95% CI [-4.404, 6.032], t-test p=0.6873 (not significant), Wilcoxon p=1.0000, Cohen's d=0.194
+  fedavg (41.70% ± 2.17) vs local_20 (40.99% ± 3.84): diff=0.704 pts, 95% CI [-5.256, 6.664], t-test p=0.7594 (not significant), Wilcoxon p=0.8125, Cohen's d=0.147
+  fedavg (41.70% ± 2.17) vs local_5 (42.28% ± 3.36): diff=-0.588 pts, 95% CI [-4.729, 3.553], t-test p=0.7135 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.176
+  fedavg (41.70% ± 2.17) vs local_50 (41.63% ± 2.17): diff=0.068 pts, 95% CI [-3.695, 3.831], t-test p=0.9624 (not significant), Wilcoxon p=0.6250, Cohen's d=0.022
+  fednova (43.11% ± 2.38) vs fedprox (42.67% ± 1.47): diff=0.444 pts, 95% CI [-0.747, 1.635], t-test p=0.3592 (not significant), Wilcoxon p=0.4375, Cohen's d=0.463
+  fednova (43.11% ± 2.38) vs local_10 (40.57% ± 2.16): diff=2.538 pts, 95% CI [-2.306, 7.382], t-test p=0.2194 (not significant), Wilcoxon p=0.3125, Cohen's d=0.651
+  fednova (43.11% ± 2.38) vs local_100 (40.88% ± 3.18): diff=2.228 pts, 95% CI [-2.435, 6.891], t-test p=0.2553 (not significant), Wilcoxon p=0.3125, Cohen's d=0.593
+  fednova (43.11% ± 2.38) vs local_20 (40.99% ± 3.84): diff=2.118 pts, 95% CI [-2.714, 6.950], t-test p=0.2905 (not significant), Wilcoxon p=0.6250, Cohen's d=0.544
+  fednova (43.11% ± 2.38) vs local_5 (42.28% ± 3.36): diff=0.826 pts, 95% CI [-3.511, 5.163], t-test p=0.6249 (not significant), Wilcoxon p=0.6250, Cohen's d=0.236
+  fednova (43.11% ± 2.38) vs local_50 (41.63% ± 2.17): diff=1.482 pts, 95% CI [-1.657, 4.621], t-test p=0.2601 (not significant), Wilcoxon p=0.4375, Cohen's d=0.586
+  fedprox (42.67% ± 1.47) vs local_10 (40.57% ± 2.16): diff=2.094 pts, 95% CI [-1.854, 6.042], t-test p=0.2148 (not significant), Wilcoxon p=0.4375, Cohen's d=0.659
+  fedprox (42.67% ± 1.47) vs local_100 (40.88% ± 3.18): diff=1.784 pts, 95% CI [-2.270, 5.838], t-test p=0.2888 (not significant), Wilcoxon p=0.3125, Cohen's d=0.546
+  fedprox (42.67% ± 1.47) vs local_20 (40.99% ± 3.84): diff=1.674 pts, 95% CI [-2.906, 6.254], t-test p=0.3676 (not significant), Wilcoxon p=0.6250, Cohen's d=0.454
+  fedprox (42.67% ± 1.47) vs local_5 (42.28% ± 3.36): diff=0.382 pts, 95% CI [-3.897, 4.661], t-test p=0.8164 (not significant), Wilcoxon p=0.8125, Cohen's d=0.111
+  fedprox (42.67% ± 1.47) vs local_50 (41.63% ± 2.17): diff=1.038 pts, 95% CI [-1.597, 3.673], t-test p=0.3355 (not significant), Wilcoxon p=0.4375, Cohen's d=0.489
+  local_10 (40.57% ± 2.16) vs local_100 (40.88% ± 3.18): diff=-0.310 pts, 95% CI [-6.258, 5.638], t-test p=0.8919 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.065
+  local_10 (40.57% ± 2.16) vs local_20 (40.99% ± 3.84): diff=-0.420 pts, 95% CI [-6.710, 5.870], t-test p=0.8619 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.083
+  local_10 (40.57% ± 2.16) vs local_5 (42.28% ± 3.36): diff=-1.712 pts, 95% CI [-6.123, 2.699], t-test p=0.3419 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.482
+  local_10 (40.57% ± 2.16) vs local_50 (41.63% ± 2.17): diff=-1.056 pts, 95% CI [-5.992, 3.880], t-test p=0.5844 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.266
+  local_100 (40.88% ± 3.18) vs local_20 (40.99% ± 3.84): diff=-0.110 pts, 95% CI [-2.368, 2.148], t-test p=0.8989 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.060
+  local_100 (40.88% ± 3.18) vs local_5 (42.28% ± 3.36): diff=-1.402 pts, 95% CI [-8.853, 6.049], t-test p=0.6290 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.234
+  local_100 (40.88% ± 3.18) vs local_50 (41.63% ± 2.17): diff=-0.746 pts, 95% CI [-3.007, 1.515], t-test p=0.4115 (not significant), Wilcoxon p=0.4375, Cohen's d=-0.410
+  local_20 (40.99% ± 3.84) vs local_5 (42.28% ± 3.36): diff=-1.292 pts, 95% CI [-8.661, 6.077], t-test p=0.6519 (not significant), Wilcoxon p=0.6250, Cohen's d=-0.218
+  local_20 (40.99% ± 3.84) vs local_50 (41.63% ± 2.17): diff=-0.636 pts, 95% CI [-3.301, 2.029], t-test p=0.5438 (not significant), Wilcoxon p=1.0000, Cohen's d=-0.296
+  local_5 (42.28% ± 3.36) vs local_50 (41.63% ± 2.17): diff=0.656 pts, 95% CI [-4.681, 5.993], t-test p=0.7501 (not significant), Wilcoxon p=0.8125, Cohen's d=0.153
