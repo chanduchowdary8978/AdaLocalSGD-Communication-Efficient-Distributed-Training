@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# Local datasets and generated training artifacts
+data/
+logs/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Generated backups and temporary files
+results_backup_*/
+plots_backup_*/
+*.tmp
+*.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
